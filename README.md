@@ -8,7 +8,7 @@
 >
 > **Caminho para o executável: ./dist/main.exe**
 > 
-> [Repositório Github](https://github.com/olwr/tiny-checkers)
+> [Repositório Github](https://github.com/olwr/tiny_checkers)
 
 Tiny Checkers tem como premissa ser um jogo de damas isométrico onde as peças são lanceiros e, ao invés da peça pular/"comer" outra, o lanceiro ataca o outro para tirá-lo do tabuleiro. Na demo, infelizmente, não deu tempo de implementar essa parte visual do jogo, tendo no seu lugar peças provisórias, mas os assets e as suas animações futuras já estão inclusos no diretório do projeto.
 
